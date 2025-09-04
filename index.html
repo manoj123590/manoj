@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj- Portfolio</title>
+    <link rel="shortcut icon" href="Manoj (2).jpg" type="image/x-icon">
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library (for scroll animations) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Header / Navbar -->
+    <header class="header" data-aos="fade-down">
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">Manoj</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-up">
+                    <p class="intro-text">Hi, I’m Manoj👋</p>
+                    <h1 class="title-text">Web Developer | App Developer</h1>
+                    <p class="tagline">I build beautiful, responsive, and user-friendly websites.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="/path/to/your/resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                    <img src="Manoj (2).jpg" alt="Your Professional Image or Avatar">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Me Section -->
+        <section id="about" class="about">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-container">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="Manoj (2).jpg" alt="Your Photo">
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h3>My Story</h3>
+                    <p>I am Manoj, a passionate Computer Science student with strong interests in programming, technology, and innovation. I enjoy building creative projects, from developing new programming languages to designing professional websites and applications. With a growing focus on data science, web and app development, and digital solutions, I aim to solve real-world problems through technology. I am committed to continuous learning and always eager to explore new ideas and opportunities.</p>
+                    <p><strong>Key Skills:</strong> React, Node.js, Python, SQL.</p>
+                    <a href="/path/to/your/resume.pdf" class="btn btn-primary" download>Download Resume</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="150"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="250"><i class="fab fa-react"></i><span>React</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="350"><i class="fab fa-python"></i><span>Python</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="400"><i class="fas fa-database"></i><span>SQL</span></div>
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="450"><i class="fab fa-git-alt"></i><span>Git</span></div>
+            </div>
+        </section>
+        
+        <!-- 5. Projects Showcase -->
+        <section id="projects" class="projects">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="zoom-in-up">
+                    <img src="chart.png" alt="Project Thumbnail">
+                    <div class="project-info">
+                        <h3>Chart Generator</h3>
+                        <p>It's generator a chart for data source information it supports excel, csv, file</p>
+                        <div class="project-tags">
+                            <span>Typescript</span><span>Css</span><span>Java Script</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://v0-senior-full-stack-project.vercel.app/" class="btn btn-secondary">Live Demo</a>
+                            <a href="https://github.com/manoj123590/chart-generator.git" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="100">
+                    <img src="google.png" alt="Project Thumbnail">
+                    <div class="project-info">
+                        <h3>Google Clone</h3>
+                        <p>Google chrome is used for an simple html css and javascript. look like for an Google homepage similar to that it have been an actions of Google and you have to search for any things these have to go for the Google they come the results for us</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary">Live Demo</a>
+                            <a href="https://github.com/manoj123590/Google-Clone-Website.git" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="200">
+                    <img src="python.webp" alt="Project Thumbnail">
+                    <div class="project-info">
+                        <h3>Python Stock closing </h3>
+                        <p>customer stack closing to see visizial To visual the all of the data For the starting price and closing price Of the stock closing Project </p>
+                        <div class="project-tags">
+                            <span> Python </span><span> Python libraries </span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary">Live Demo</a>
+                            <a href="https://github.com/manoj123590/python-project-stock-closing.git" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Experience & Education (Timeline) -->
+        <section id="experience" class="experience">
+            <h2 class="section-title" data-aos="fade-up">Experience & Education</h2>
+            <div class="timeline">
+                <!-- Experience Item -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Software Developer Intern</h3>
+                        <p class="company">Tech Company Inc.</p>
+                        <p class="duration">June 2025 - Aug 2022</p>
+                        <ul>
+                            <li>Developed and maintained web applications using React and Node.js.</li>
+                            <li>Collaborated with a team of developers to ship new features.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Education Item -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Science in Computer Science with Data Science</h3>
+                        <p class="company">DRBCCC Hindu College University of Madras</p>
+                        <p class="duration">2024 - 2027</p>
+                        <ul>
+                            <li>Relevant coursework: Data Structures, Algorithms, Web Development.</li>
+                            <li>GPA: 3.8/4.0</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 7. Blog Section -->
+        <section id="blog" class="blog">
+             <h2 class="section-title" data-aos="fade-up">My Blog</h2>
+             <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="post1.png" alt="Blog Thumbnail">
+                    <div class="blog-content">
+                        <h3>Ghibli style images Postive or Negative</h3>
+                        <p>Ghibli-style images have become a major trend due to their nostalgic and artistic appeal. While this trend is generally positive, there are some drawbacks and potential concerns, including data security risks. Here’s a breakdown:</p>
+                        <a href="https://datasciencewithmanoj.blogspot.com/search?updated-max=2025-04-02T19:50:00-07:00&max-results=7&m=1" class="btn-read-more">Read More &rarr;</a>
+                    </div>
+                </div>
+                <!-- Blog Post 2 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="trump.png" alt="Blog Thumbnail">
+                    <div class="blog-content">
+                        <h3>Dangerous zone of America</h3>
+                        <p>This article outlines the reasons behind rising prices of goods in the United States and the economic consequences this may have on India. It highlights how panic buying has led to price surges of up to 104% for essential commodities, and how trade relations and industry-specific factors are being influenced by these developments.</p>
+                        <a href="https://datasciencewithmanoj.blogspot.com/search?updated-max=2025-04-02T19:50:00-07:00&max-results=7&m=1" class="btn-read-more">Read More &rarr;</a>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- 9. Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-form" data-aos="fade-right">
+                    <form action="https://formspree.io/f/your_form_id" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info" data-aos="fade-left">
+                    <p>Or reach out to me on:</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/manoj-m-mohan/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://github.com/manoj123590" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" target="_blank"><i class="fab fa-youtube"></i>YouTube</a>
+                        <a href="mailto:m.manoj292607@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Manoj. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a> | 
+                <a href="#projects">Projects</a> | 
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/manoj-m-mohan/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/manoj123590" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Your Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
